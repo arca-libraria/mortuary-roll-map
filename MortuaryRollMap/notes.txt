@@ -1,0 +1,20 @@
+23 July 2026
+
+✔ Created MortuaryRollMap project
+✔ Organised project folders (data, scripts, web)
+✔ Added TEI XML to data/
+✔ Opened project in VS Code
+✔ Found all 379 <msItem> elements
+
+
+
+To start the map:
+Terminal at project folder and run:
+python3 -m http.server 8000
+
+Navigate to the following address in browser:
+http://localhost:8000/web/
+
+Type ctrl+c (even on mac) in terminal to end the session
+
+Hard refresh in firefox is cmd + shift + r

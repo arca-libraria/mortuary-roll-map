@@ -1,0 +1,2606 @@
+[
+    {
+        "number": 1,
+        "title": "Cathedral and Priory Church of Saint Andrew the Apostle, Rochester",
+        "house": "Cathedral Priory of St. Andrew, Rochester, Kent",
+        "latitude": 51.388933,
+        "longitude": 0.503215
+    },
+    {
+        "number": 2,
+        "title": "Abbey Church of Saint Augustine, Canterbury",
+        "house": "St Augustine's Abbey, Canterbury, Kent",
+        "latitude": 51.278126,
+        "longitude": 1.088156
+    },
+    {
+        "number": 3,
+        "title": "Hospital of Saint Gregory, Canterbury",
+        "house": "St. Gregory's Priory and Hospital, Canterbury, Kent",
+        "latitude": 51.282716,
+        "longitude": 1.084361
+    },
+    {
+        "number": 4,
+        "title": "Priory of Saint Sepulchre, Canterbury",
+        "house": "St Sepulchre's, Kent",
+        "latitude": 51.273911,
+        "longitude": 1.084642
+    },
+    {
+        "number": 5,
+        "title": "The Cathedral and Abbey Church of Christ, Canterbury",
+        "house": "Canterbury Cathedral, Kent",
+        "latitude": 51.279689,
+        "longitude": 1.083183
+    },
+    {
+        "number": 6,
+        "title": "Abbey of Saint Saviour, Faversham",
+        "house": "Faversham Abbey, Kent",
+        "latitude": 51.316667,
+        "longitude": 0.895833
+    },
+    {
+        "number": 7,
+        "title": "Priory of Saint Mary, Shouldham",
+        "house": "Shouldham Priory, Norfolk",
+        "latitude": 52.65744673811411,
+        "longitude": 0.48418132590906343
+    },
+    {
+        "number": 8,
+        "title": "Abbey of Saint Mary, Sawtry",
+        "house": "Sawtry Abbey, Cambridgeshire",
+        "latitude": 52.4275,
+        "longitude": -0.239444
+    },
+    {
+        "number": 9,
+        "title": "Abbey of Saint Mary, Boxley",
+        "house": "Boxley Abbey, Sandling, Kent",
+        "latitude": 51.301925,
+        "longitude": 0.544854
+    },
+    {
+        "number": 10,
+        "title": "Saint Mary's Abbey, Malling",
+        "house": "West Malling Abbey, Kent",
+        "latitude": 51.293333,
+        "longitude": 0.412222
+    },
+    {
+        "number": 11,
+        "title": "Priory of Saint Mary and Saint Nicholas, Leeds (Kent)",
+        "house": "Leeds Priory, Kent",
+        "latitude": 51.247222,
+        "longitude": 0.611111
+    },
+    {
+        "number": 12,
+        "title": "Abbey of the Vale of Saint Mary, Croxden",
+        "house": "Croxden Abbey, Staffordshire",
+        "latitude": 52.954444,
+        "longitude": -1.903611
+    },
+    {
+        "number": 13,
+        "title": "Abbey of Blessed Thomas the Martyr, Lesnes",
+        "house": "Lesnes (Westwood) Abbey, London",
+        "latitude": 51.488611,
+        "longitude": 0.128889
+    },
+    {
+        "number": 14,
+        "title": "Priory of Saint Mary, Bradwell",
+        "house": "Bradwell Priory, Buckinghamshire",
+        "latitude": 52.048,
+        "longitude": -0.7947
+    },
+    {
+        "number": 15,
+        "title": "Abbey of Saint Mary and Saint Ethelburga, Barking",
+        "house": "Barking Abbey, London",
+        "latitude": 51.535556,
+        "longitude": 0.075278
+    },
+    {
+        "number": 16,
+        "title": "Priory of the Holy Trinity, Ipswich",
+        "house": "Priory of the Holy Trinity, Suffolk",
+        "latitude": 52.0632,
+        "longitude": 1.1574
+    },
+    {
+        "number": 17,
+        "title": "Priory of Saint Mary, Stratford-at-Bow",
+        "house": "Bromley-by-Bow (Stratford-at-Bow) Priory, London",
+        "latitude": 51.5287,
+        "longitude": -0.0169
+    },
+    {
+        "number": 18,
+        "title": "Priory of Saint Leonard, Bromley, London",
+        "house": "St Leonard's Priory",
+        "latitude": 51.5284,
+        "longitude": -0.01305
+    },
+    {
+        "number": 19,
+        "title": "Priory of Saint John the Baptist, Shoreditch, London",
+        "house": "Holywell Priory",
+        "latitude": 51.525066,
+        "longitude": -0.07995
+    },
+    {
+        "number": 20,
+        "title": "Priory of Saint James, Old Buckenham, Norfolk",
+        "house": "(Old) Buckenham Priory",
+        "latitude": 52.4911,
+        "longitude": 1.0497
+    },
+    {
+        "number": 21,
+        "title": "Church of the Holy Cross and Saint Helen, Bishopsgate, London",
+        "house": "St Helen's Church, Bishopsgate, London",
+        "latitude": 51.5148,
+        "longitude": -0.0818
+    },
+    {
+        "number": 22,
+        "title": "Priory of Saint Mary, Clerkenwell, London",
+        "house": "St Mary's Priory, Clerkenwell, London",
+        "latitude": 51.5236,
+        "longitude": -0.1056
+    },
+    {
+        "number": 23,
+        "title": "Church of Saint Mary, Southwark, London",
+        "house": "Cathedral and Collegiate Church of St Saviour and St Mary Overie, Southwark, London",
+        "latitude": 51.506111,
+        "longitude": -0.089722
+    },
+    {
+        "number": 24,
+        "title": "Abbey Church of Saint Peter, Westminster, London",
+        "house": "Westminster Abbey, London",
+        "latitude": 51.499444,
+        "longitude": -0.1275
+    },
+    {
+        "number": 25,
+        "title": "Infirmary chapel of Saint Thomas de Pratis",
+        "house": "St. Thomas' Hospital, London",
+        "latitude": 51.506111,
+        "longitude": -0.089722
+    },
+    {
+        "number": 26,
+        "title": "Priory of the Holy Trinity, Aldgate, London",
+        "house": "Holy Trinity Priory, Aldgate, London",
+        "latitude": 51.5136,
+        "longitude": -0.078
+    },
+    {
+        "number": 27,
+        "title": "Abbey of Saint Saviour, Bermondsey Abbey",
+        "house": "Bermondsey Abbey, London",
+        "latitude": 51.4975,
+        "longitude": -0.080833
+    },
+    {
+        "number": 28,
+        "title": "Abbey of the Holy Cross, Waltham",
+        "house": "Waltham Abbey, Essex",
+        "latitude": 51.6875,
+        "longitude": -0.0035
+    },
+    {
+        "number": 29,
+        "title": "Priory of Saint Mary, Cheshunt",
+        "house": "Cheshunt Priory, Hertfordshire",
+        "latitude": 51.704,
+        "longitude": -0.617
+    },
+    {
+        "number": 30,
+        "title": "Priory of Saint John the Baptist, ?Rowney",
+        "house": "?Rowney Priory, Hertfordshire",
+        "latitude": 51.86410551012749,
+        "longitude": -0.04424176172399673
+    },
+    {
+        "number": 31,
+        "title": "Abbey of Saint Augustine, Bristol",
+        "house": "Abbey Church of Saint Augustine of Canterbury - now Bristol Cathedral, Bristol",
+        "latitude": 51.4517,
+        "longitude": -2.6007
+    },
+    {
+        "number": 32,
+        "title": "Priory of Saint John the Baptist, Stoke-by-Clare",
+        "house": "Stoke-by-Clare Priory, Stoke-by-Clare, Suffolk",
+        "latitude": 52.06118943116924,
+        "longitude": 0.5384874219954143
+    },
+    {
+        "number": 33,
+        "title": "Priory of Saint Mary and Holy Cross, Castle Hedingham",
+        "house": "Castle Hedingham Priory, Essex",
+        "latitude": 51.99009,
+        "longitude": 0.588343
+    },
+    {
+        "number": 34,
+        "title": "Saint Mary de",
+        "house": "",
+        "latitude": 52.521861,
+        "longitude": 1.509247
+    },
+    {
+        "number": 35,
+        "title": "Priory of Saint Mary, Colne",
+        "house": "Earls Colne Priory, Essex",
+        "latitude": 51.9267,
+        "longitude": 0.71
+    },
+    {
+        "number": 36,
+        "title": "Priory of Saint Peter, Horkesley",
+        "house": "Little Horkesley Priory, Essex",
+        "latitude": 51.951902511035684,
+        "longitude": 0.8506792334797973
+    },
+    {
+        "number": 37,
+        "title": "Abbey of Saint John the Baptist, Colchester",
+        "house": "St John's Abbey, Colchester, Essex",
+        "latitude": 51.885544,
+        "longitude": 0.901575
+    },
+    {
+        "number": 38,
+        "title": "Priory of Saint Botolph, Colchester",
+        "house": "Saint Botolph's Priory, Colchester, Essex",
+        "latitude": 51.88748072764996,
+        "longitude": 0.9047805196768198
+    },
+    {
+        "number": 39,
+        "title": "Abbey of Saint Edmund, Bury St Edmunds",
+        "house": "Bury St Edmunds Abbey, Bury St Edmunds, Suffolk",
+        "latitude": 52.2441,
+        "longitude": 0.7192
+    },
+    {
+        "number": 40,
+        "title": "Abbey of Saint Mary, Bruern",
+        "house": "Bruern Abbey, Oxfordshire",
+        "latitude": 51.867,
+        "longitude": -1.636
+    },
+    {
+        "number": 41,
+        "title": "Priory of Saints Peter and Mary Magdalene, Fordham",
+        "house": "Fordham Priory, Cambridgeshire",
+        "latitude": 52.3054,
+        "longitude": 0.3865
+    },
+    {
+        "number": 42,
+        "title": "Priory of Saint Mary, Swaffham ?Bulbeck",
+        "house": "Swaffham Bulbeck Priory, Cambridgeshire",
+        "latitude": 52.2513298115299,
+        "longitude": 0.296165779194533
+    },
+    {
+        "number": 43,
+        "title": "Abbey of Saints Mary and Nicholas, Maldon",
+        "house": "Beeleigh (Maldon) Abbey, Essex",
+        "latitude": 51.7379,
+        "longitude": 0.6635
+    },
+    {
+        "number": 44,
+        "title": "Priory of Saint Mary and John the Baptist, Bicknacre (Woodham Ferrers and Bicknacre)",
+        "house": "Bicknacre (Woodham) Priory",
+        "latitude": 51.694663380254276,
+        "longitude": 0.5826391718060918
+    },
+    {
+        "number": 45,
+        "title": "Priory of Saint John the Evangelist, Little Leighs",
+        "house": "Leez (Little Leighs) Priory, Essex",
+        "latitude": 51.839473,
+        "longitude": 0.467235
+    },
+    {
+        "number": 46,
+        "title": "Priory of Saint Mary, Little Dunmow",
+        "house": "Little Dunmow Priory, Essex",
+        "latitude": 51.865084,
+        "longitude": 0.403823
+    },
+    {
+        "number": 47,
+        "title": "Priory of Saint Mary, Hatfield Regis",
+        "house": "Hatfield Regis Priory, Hatfield Broad Oak, Essex",
+        "latitude": 51.82781,
+        "longitude": 0.24271
+    },
+    {
+        "number": 48,
+        "title": "Priory (Abbey) of Saint Mary and Saint James, Saffron Walden",
+        "house": "Walden Priory (Abbey), Essex",
+        "latitude": 52.022395,
+        "longitude": 0.241184
+    },
+    {
+        "number": 49,
+        "title": "Priory of the Holy Trinity and Saint Mary Magdalene, Ickleton",
+        "house": "Ickleton Priory, Cambridgeshire",
+        "latitude": 52.070833,
+        "longitude": 0.170833
+    },
+    {
+        "number": 50,
+        "title": "Priory of Saint Mary, Ixworth",
+        "house": "Ixworth Priory, Suffolk",
+        "latitude": 52.298,
+        "longitude": 0.829
+    },
+    {
+        "number": 51,
+        "title": "Priory of Saint George, Thetford",
+        "house": "St George's Priory, Thetford, Norfolk",
+        "latitude": 52.406427,
+        "longitude": 0.752199
+    },
+    {
+        "number": 52,
+        "title": "Priory of the Holy Sepulchre, Thetford",
+        "house": "Holy Sepulchre Priory, Thetford, Norfolk",
+        "latitude": 52.4137,
+        "longitude": 0.7406
+    },
+    {
+        "number": 53,
+        "title": "Priory of Saint Mary, Thetford",
+        "house": "Thetford Priory, Norfolk",
+        "latitude": 52.4165,
+        "longitude": 0.742382
+    },
+    {
+        "number": 54,
+        "title": "Priory of Saint Thomas of Canterbury, Broomhill, Norfolk",
+        "house": "Broomhill Priory",
+        "latitude": 52.45684,
+        "longitude": 0.632746
+    },
+    {
+        "number": 55,
+        "title": "Abbey of Saint Mary, West Dereham",
+        "house": "West Dereham Abbey, West Dereham, Norfolk",
+        "latitude": 52.5781,
+        "longitude": 0.4503
+    },
+    {
+        "number": 56,
+        "title": "Priory of Saint Mary Magdalene, Pentney",
+        "house": "Pentney Priory",
+        "latitude": 52.6792,
+        "longitude": 0.515539
+    },
+    {
+        "number": 57,
+        "title": "Priory of Saint Katherine, Blackborough",
+        "house": "Blackborough Priory",
+        "latitude": 52.698471,
+        "longitude": 0.475943
+    },
+    {
+        "number": 58,
+        "title": "Abbey of Saint Mary and Saint Ethelfled, Romsey",
+        "house": "Romset Abbey",
+        "latitude": 50.989722,
+        "longitude": -1.501389
+    },
+    {
+        "number": 59,
+        "title": "Priory of the Holy Trinity, Mottisfont",
+        "house": "Mottisfont Priory",
+        "latitude": null,
+        "longitude": null
+    },
+    {
+        "number": 60,
+        "title": "Abbey of Saint Mary and Saint Melor, Amesbury",
+        "house": "Amesbury Abbey (Priory), Amesbury, Wiltshire",
+        "latitude": 51.174,
+        "longitude": -1.784
+    },
+    {
+        "number": 61,
+        "title": "Abbey of Saint Mary, Sherborne",
+        "house": "Sherborne Abbey, Sherborne, Dorset",
+        "latitude": 50.946667,
+        "longitude": -2.516667
+    },
+    {
+        "number": 62,
+        "title": "Abbey of Saint Peter and Saint Eadwold, Cerne",
+        "house": "Cerne Abbey, Dorset",
+        "latitude": 50.8106,
+        "longitude": -2.4754
+    },
+    {
+        "number": 63,
+        "title": "Abbey Saint Mary and Saint Sampson, Middleton, Dorset",
+        "house": "Milton (Middleton) Abbey, Dorset",
+        "latitude": 50.820206,
+        "longitude": -2.287431
+    },
+    {
+        "number": 64,
+        "title": "Priory of Saint Mary, Holme",
+        "house": "Holme (Holne) Priory, Dorset",
+        "latitude": 50.673251,
+        "longitude": -2.144031
+    },
+    {
+        "number": 65,
+        "title": "Abbey of Saint Mary, Bindon",
+        "house": "Bindon Abbey, Dorset",
+        "latitude": 50.682,
+        "longitude": -2.22
+    },
+    {
+        "number": 66,
+        "title": "Abbey of Saint Peter, Abbotsbury",
+        "house": "Abbotsbury Abbey, Dorset",
+        "latitude": 50.664472,
+        "longitude": -2.598722
+    },
+    {
+        "number": 67,
+        "title": "Abbey of Saint Mary, Forde",
+        "house": "Forde Abbey, Dorset",
+        "latitude": 50.842587,
+        "longitude": -2.911457
+    },
+    {
+        "number": 68,
+        "title": "Abbey of Saint Mary, Dunkeswell",
+        "house": "Dunkeswell Abbey (Priory), Devon",
+        "latitude": 50.88945581505426,
+        "longitude": -3.219966471087629
+    },
+    {
+        "number": 69,
+        "title": "Saint Mary,",
+        "house": "",
+        "latitude": null,
+        "longitude": null
+    },
+    {
+        "number": 70,
+        "title": "Abbey of Saint Mary and Saint John the Evangelist, Canonsleigh",
+        "house": "Canonsleigh Abbey, Devon",
+        "latitude": 50.948056,
+        "longitude": -3.329444
+    },
+    {
+        "number": 71,
+        "title": "Priory of Saint Mary, Kerswell",
+        "house": "Kerswell (Carswell) Priory, Devon",
+        "latitude": 50.849253,
+        "longitude": -3.316734
+    },
+    {
+        "number": 72,
+        "title": "Priory of Saint James, Exeter",
+        "house": "St James Priory, Exeter, Devon",
+        "latitude": 50.708658,
+        "longitude": -3.515571
+    },
+    {
+        "number": 73,
+        "title": "Priory of Saint Nicholas, Exeter",
+        "house": "St Nicholas' Priory, Exeter, Devon",
+        "latitude": 50.7218,
+        "longitude": -3.535
+    },
+    {
+        "number": 74,
+        "title": "Priory of Saint Andrew, Cowick",
+        "house": "Cowick Priory, Devon",
+        "latitude": 50.713,
+        "longitude": -3.554
+    },
+    {
+        "number": 75,
+        "title": "Abbey of St Saviour, Torquay",
+        "house": "Torre Abbey, Torquay, Devon",
+        "latitude": 50.464,
+        "longitude": -3.541
+    },
+    {
+        "number": 76,
+        "title": "Priory of Saint Mary, Totnes",
+        "house": "Totnes Priory, Totnes, Devon",
+        "latitude": 50.431854,
+        "longitude": -3.687836
+    },
+    {
+        "number": 77,
+        "title": "Abbey of Saint Mary, Buckfast",
+        "house": "Buckfast Abbey, Devon",
+        "latitude": 50.492778,
+        "longitude": -3.775556
+    },
+    {
+        "number": 78,
+        "title": "Abbey of the Blessed Apostles Peter and Paul, Plympton",
+        "house": "Plympton Priory, Devon",
+        "latitude": null,
+        "longitude": null
+    },
+    {
+        "number": 79,
+        "title": "Abbey of Saint Mary and Saint Rumon, Tavistock",
+        "house": "Tavistock Abbey, Devon",
+        "latitude": 50.549451,
+        "longitude": -4.144995
+    },
+    {
+        "number": 80,
+        "title": "Priory of Saint German, Saint Germans",
+        "house": "St German's Priory, Cornwall",
+        "latitude": 50.397,
+        "longitude": -4.309
+    },
+    {
+        "number": 81,
+        "title": "Priory of Saint Cadix, St Veep, Cornwall",
+        "house": "St Cadix's Priory, St Veep, Cornwall",
+        "latitude": 50.36195683268285,
+        "longitude": -4.622967721263958
+    },
+    {
+        "number": 82,
+        "title": "Priory of Saint Andrew, Tywardreath",
+        "house": "Tywardreath, Cornwall",
+        "latitude": 50.3576,
+        "longitude": -4.6945
+    },
+    {
+        "number": 83,
+        "title": "Priory of Saint Petroc, Bodmin",
+        "house": "Bodmin Priory, Cornwall",
+        "latitude": 50.4714,
+        "longitude": -4.7168
+    },
+    {
+        "number": 84,
+        "title": "Priory of Saint Stephen, Launceston",
+        "house": "Launceston Priory, Cornwall",
+        "latitude": 50.64089991442201,
+        "longitude": -4.364536888226199
+    },
+    {
+        "number": 85,
+        "title": "Abbey of Saint Nectan, Hartland",
+        "house": "Hartland Abbey, Devon",
+        "latitude": 50.996667,
+        "longitude": -4.508611
+    },
+    {
+        "number": 86,
+        "title": "Priory of Saint Gregory, Frithelstock",
+        "house": "Frithelstock Priory, Devon",
+        "latitude": 50.955,
+        "longitude": -4.188333
+    },
+    {
+        "number": 87,
+        "title": "Priory of Saint Mary Magdalene, Barnstaple",
+        "house": "Barnstaple Priory, Devon",
+        "latitude": 51.088473,
+        "longitude": -4.062436
+    },
+    {
+        "number": 88,
+        "title": "Priory of Saint Nicholas, Barlinch",
+        "house": "Barlynch (Barlinch) Priory, Brompton Regis, Somerset",
+        "latitude": 51.0502,
+        "longitude": -3.52937
+    },
+    {
+        "number": 89,
+        "title": "Priory of Saint Mary, Pilton",
+        "house": "Pilton Priory, Devon",
+        "latitude": 51.0884,
+        "longitude": -4.0625
+    },
+    {
+        "number": 90,
+        "title": "Priory of Saint George the Martyr, Dunster",
+        "house": "Dunster Priory, Somerset",
+        "latitude": 51.1836,
+        "longitude": -3.4484
+    },
+    {
+        "number": 91,
+        "title": "Abbey of Saint Mary, Cleeve",
+        "house": "Cleeve Abbey, Somerset",
+        "latitude": 51.155556,
+        "longitude": -3.364167
+    },
+    {
+        "number": 92,
+        "title": "Abbey of Saint Aethelwin, Athelney",
+        "house": "Athelney Abbey, Somerset",
+        "latitude": 51.0593,
+        "longitude": -2.93458
+    },
+    {
+        "number": 93,
+        "title": "?Scholars of Bedford",
+        "house": "",
+        "latitude": null,
+        "longitude": null
+    },
+    {
+        "number": 94,
+        "title": "Priory of the Apostles Peter and Paul, Taunton",
+        "house": "Taunton Priory, Somerset",
+        "latitude": 51.018083,
+        "longitude": -3.098198
+    },
+    {
+        "number": 95,
+        "title": "Abbey of Saint Peter, Muchelney",
+        "house": "Muchelney Abbey, Somerset",
+        "latitude": 51.020556,
+        "longitude": -2.815
+    },
+    {
+        "number": 96,
+        "title": "Priory of Saint Mary, Cartmel",
+        "house": "Cartmel Priory, Cumbria",
+        "latitude": 54.201111,
+        "longitude": -2.952222
+    },
+    {
+        "number": 97,
+        "title": "Priory of the Apostles Peter and Paul, Montacute",
+        "house": "Montacute Priory, Somerset",
+        "latitude": 50.948889,
+        "longitude": -2.7175
+    },
+    {
+        "number": 98,
+        "title": "Abbey of Saint Mary, Glastonbury",
+        "house": "Glastonbury Abbey, Somerset",
+        "latitude": 51.145556,
+        "longitude": -2.714444
+    },
+    {
+        "number": 99,
+        "title": "Abbey of Saint Mary, Merevale",
+        "house": "Merevale Abbey, Warwickshire",
+        "latitude": 52.57656,
+        "longitude": -1.57282
+    },
+    {
+        "number": 100,
+        "title": "Priory of Saint James, Bristol",
+        "house": "Priory of Saint James, Bristol",
+        "latitude": 51.458522,
+        "longitude": -2.593669
+    },
+    {
+        "number": 101,
+        "title": "Abbey of Saint Mary, Keynsham",
+        "house": "Keynsham Abbey, Somerset",
+        "latitude": 51.4172,
+        "longitude": -2.4961
+    },
+    {
+        "number": 102,
+        "title": "Abbey of the Blessed Apostles Peter and Paul, Bath",
+        "house": "Bath Abbey, Somerset",
+        "latitude": 51.381389,
+        "longitude": -2.358889
+    },
+    {
+        "number": 103,
+        "title": "Priory of Saint Mary Magdalene, Farleigh",
+        "house": "(Monkton) Farleigh Priory, Wiltshire",
+        "latitude": 51.389,
+        "longitude": -2.2798
+    },
+    {
+        "number": 104,
+        "title": "Abbey of Saint Werburg, Chester (now Chester Cathedral)",
+        "house": "Chester Cathedral, Cheshire",
+        "latitude": 53.1919,
+        "longitude": -2.8906
+    },
+    {
+        "number": 105,
+        "title": "Abbey Church of Saint John the Baptist, Chester",
+        "house": "St John the Baptist's Church, Chester, Cheshire",
+        "latitude": 53.189,
+        "longitude": -2.8856
+    },
+    {
+        "number": 106,
+        "title": "Priory of Saint Mary, Chester",
+        "house": "Chester Priory, Cheshire",
+        "latitude": 53.18644868914895,
+        "longitude": -2.891266913672141
+    },
+    {
+        "number": 107,
+        "title": "Priory of Saints Mary and Leonard, Esholt",
+        "house": "Esholt Priory, West Yorkshire",
+        "latitude": 53.852944,
+        "longitude": -1.714861
+    },
+    {
+        "number": 108,
+        "title": "Abbey of Saint Mary, Stanlow",
+        "house": "Stanlow Abbey, Cheshire",
+        "latitude": 53.29,
+        "longitude": -2.86
+    },
+    {
+        "number": 109,
+        "title": "Priory of Saint Mary, Norton",
+        "house": "Norton Priory (Abbey), Cheshire",
+        "latitude": 53.3423,
+        "longitude": -2.6799
+    },
+    {
+        "number": 110,
+        "title": "Abbey of Saint Mary, Cokersand",
+        "house": "Cockersand Abbey, Lancashire",
+        "latitude": 53.977,
+        "longitude": -2.875
+    },
+    {
+        "number": 111,
+        "title": "Priory of Saint Mary, Conishead",
+        "house": "Conishead Priory, Cumbria",
+        "latitude": 54.1732,
+        "longitude": -3.067
+    },
+    {
+        "number": 112,
+        "title": "Abbey of Saint Mary, Furness",
+        "house": "Furness Abbey, Cumbria",
+        "latitude": 54.135278,
+        "longitude": -3.197778
+    },
+    {
+        "number": 113,
+        "title": "Abbey of Saint Mary, Kirkstall",
+        "house": "Kirkstall Abbey, West Yorkshire",
+        "latitude": 53.821,
+        "longitude": -1.6066
+    },
+    {
+        "number": 114,
+        "title": "Priory of Saint Mary, Felley",
+        "house": "Felley Priory, Nottinghamshire",
+        "latitude": 53.056456,
+        "longitude": -1.280452
+    },
+    {
+        "number": 115,
+        "title": "Priory of Saint Mary, Bradenstoke",
+        "house": "Bradenstoke Priory, Wiltshire",
+        "latitude": 51.512222,
+        "longitude": -2.003611
+    },
+    {
+        "number": 116,
+        "title": "Abbey of Saint Mary, Stanley",
+        "house": "Stanley Abbey, Wiltshire",
+        "latitude": 51.454722,
+        "longitude": -2.097222
+    },
+    {
+        "number": 117,
+        "title": "Abbey of Saint Mary and Saint Aldhelm, Malmesbury",
+        "house": "Malmesbury Abbey, Wiltshire",
+        "latitude": 51.5847,
+        "longitude": -2.0984
+    },
+    {
+        "number": 118,
+        "title": "Abbey of Saint Mary, Cirencester",
+        "house": "Cirencester Abbey, Gloucestershire",
+        "latitude": 51.7191,
+        "longitude": -1.966
+    },
+    {
+        "number": 119,
+        "title": "Priory of Saint Giles, Little Malvern",
+        "house": "Little Malvern Priory, Worcestershire",
+        "latitude": 52.06128450392943,
+        "longitude": -2.337506736888566
+    },
+    {
+        "number": 120,
+        "title": "Priory of Saint John the Evangelist, Cold Norton",
+        "house": "Cold Norton Priory, Oxfordshire",
+        "latitude": 51.95048699949584,
+        "longitude": -1.5128816893013355
+    },
+    {
+        "number": 121,
+        "title": "Priory of the Apostles Peter and Paul, Chacombe",
+        "house": "Chacombe (Chalcombe) Priory, Northamptonshire",
+        "latitude": 52.0911,
+        "longitude": -1.2884
+    },
+    {
+        "number": 122,
+        "title": "Priory of Saint Mary, Canons Ashby",
+        "house": "Canons Ashby Priory, Northamptonshire",
+        "latitude": 52.1496,
+        "longitude": -1.1558
+    },
+    {
+        "number": 123,
+        "title": "Priory Saint Lucian, Beauvais, and Saint Mary, Weedon Lois",
+        "house": "Weedon Pinkney Priory, Weedon Lois, Northamptonshire",
+        "latitude": 52.11795036532968,
+        "longitude": -1.1224928857753946
+    },
+    {
+        "number": 124,
+        "title": "Priory of Saint Mary, Luffield",
+        "house": "Luffield Priory, Northamptonshire",
+        "latitude": 52.06549634903836,
+        "longitude": -1.012244283984807
+    },
+    {
+        "number": 125,
+        "title": "Priory of Saint Leonard, Snelshall",
+        "house": "Snelshall Priory, Buckinghamshire",
+        "latitude": 52.002,
+        "longitude": -0.813
+    },
+    {
+        "number": 126,
+        "title": "Priory of Saint Mary, Newport Pagnell",
+        "house": "Tickford Priory, Buckinghamshire",
+        "latitude": 52.0866,
+        "longitude": -0.715
+    },
+    {
+        "number": 127,
+        "title": "Abbey of Saint John the Baptist, Lavendon",
+        "house": "Lavendon Abbey, Buckinghamshire",
+        "latitude": 52.173,
+        "longitude": -0.684
+    },
+    {
+        "number": 128,
+        "title": "Priory of Saint Paul, Newnham",
+        "house": "Newnham Priory, Bedfordshire",
+        "latitude": 52.14076,
+        "longitude": -0.44512
+    },
+    {
+        "number": 129,
+        "title": "Priory of Saints John the Baptist and John the Evangelist, Caldwell",
+        "house": "Caldwell Priory, Bedfordshire",
+        "latitude": 52.12944,
+        "longitude": -0.47649
+    },
+    {
+        "number": 130,
+        "title": "Abbey of the Blesed Mary and Blessed Queen Helena, Elstow",
+        "house": "Elstow Abbey, Bedfordshire",
+        "latitude": 52.11495,
+        "longitude": -0.46935
+    },
+    {
+        "number": 131,
+        "title": "Abbey of Saint Mary, Northampton",
+        "house": "Delapré Abbey, Northampton, Northamptonshire",
+        "latitude": 52.2247,
+        "longitude": -0.8895
+    },
+    {
+        "number": 132,
+        "title": "Abbey of Saint James, Northampton",
+        "house": "Northampton Abbey, Northamptonshire",
+        "latitude": 52.24,
+        "longitude": -0.9
+    },
+    {
+        "number": 133,
+        "title": "Priory of Saint Andrew, Northampton",
+        "house": "St Andrew's Priory, Northampton, Northamptonshire",
+        "latitude": 52.24389779710791,
+        "longitude": -0.904054045678215
+    },
+    {
+        "number": 134,
+        "title": "Priory of Saint Augustine, Daventry",
+        "house": "Daventry Priory, Northamptonshire",
+        "latitude": 52.25837857473201,
+        "longitude": -1.1591757316246531
+    },
+    {
+        "number": 135,
+        "title": "Abbey of Saint Mary, Coombe",
+        "house": "Coombe Abbey, Warwickshire",
+        "latitude": 52.41457,
+        "longitude": -1.4082
+    },
+    {
+        "number": 136,
+        "title": "Priory and Cathedral of Saint Mary, Coventry",
+        "house": "St Mary's Priory and Cathedral, Coventry, West Midlands",
+        "latitude": 52.4089,
+        "longitude": -1.5085
+    },
+    {
+        "number": 137,
+        "title": "Priory of Saint Mary, Studley",
+        "house": "Studley Priory, Oxfordshire",
+        "latitude": 51.805448,
+        "longitude": -1.13464
+    },
+    {
+        "number": 138,
+        "title": "Priory of Saint Mary, Ranton",
+        "house": "Ranton Priory (Abbey), Staffordshire",
+        "latitude": 52.81576,
+        "longitude": -2.24149
+    },
+    {
+        "number": 139,
+        "title": "Abbey of Saint Mary, Stoneleigh",
+        "house": "Stoneleigh Abbey, Warwickshire",
+        "latitude": 52.338611,
+        "longitude": -1.533611
+    },
+    {
+        "number": 140,
+        "title": "Abbey of Saint Mary, Kenilworth",
+        "house": "Kenilworth Abbey, Warwickshire",
+        "latitude": 52.34855,
+        "longitude": -1.58338
+    },
+    {
+        "number": 141,
+        "title": "Priory of Saint Leonard, Wroxall",
+        "house": "Wroxall (Wroxhall) Priory, Warwickshire",
+        "latitude": 52.3341,
+        "longitude": -1.6758
+    },
+    {
+        "number": 142,
+        "title": "Abbey of Saint James, Wigmore",
+        "house": "Wigmore Abbey, Herefordshire",
+        "latitude": 52.33660090566396,
+        "longitude": -2.868453501097394
+    },
+    {
+        "number": 143,
+        "title": "Priory of Saint Mary, Pinley",
+        "house": "Pinley Priory, Warwickshire",
+        "latitude": 52.289611,
+        "longitude": -1.688
+    },
+    {
+        "number": 144,
+        "title": "Abbey of Saint Mary and Saint John the Baptist, Alcester",
+        "house": "Alcester Abbey, Warwickshire",
+        "latitude": 52.218611,
+        "longitude": -1.873333
+    },
+    {
+        "number": 145,
+        "title": "Abbey of Saint Mary, Bordesley",
+        "house": "Bordersley Abbey, Worcestershire",
+        "latitude": 52.316667,
+        "longitude": -1.933889
+    },
+    {
+        "number": 146,
+        "title": "Priory of Saint Mary, Dodford",
+        "house": "Dodford Priory",
+        "latitude": 52.3535,
+        "longitude": -2.1002
+    },
+    {
+        "number": 147,
+        "title": "Priory of Saint Mary, Westwood",
+        "house": "Westwood Priory, Worcestershire",
+        "latitude": 52.27,
+        "longitude": -2.174
+    },
+    {
+        "number": 148,
+        "title": "Priory and Cathedral Church of Saint Mary, Worcester",
+        "house": "Worcester Cathedral and Priory",
+        "latitude": 52.188889,
+        "longitude": -2.220833
+    },
+    {
+        "number": 149,
+        "title": "Abbey of Saint Mary and Saint Eadburg, Pershore",
+        "house": "Pershore Abbey, Worcestershire",
+        "latitude": 52.188889,
+        "longitude": -2.220833
+    },
+    {
+        "number": 150,
+        "title": "Priory ofSaint Mary and Saint Michael, Great Malvern",
+        "house": "Great Malvern Priory, Worcestershire",
+        "latitude": 52.110478,
+        "longitude": -2.328589
+    },
+    {
+        "number": 151,
+        "title": "Abbey of Saint Mary and Saint Egwin, Evesham",
+        "house": "Evesham Abbey, Worcestershire",
+        "latitude": 52.0913,
+        "longitude": -1.9468
+    },
+    {
+        "number": 152,
+        "title": "Abbey of Saint Mary and Saint Kenelm, Winchcombe",
+        "house": "Winchcombe Abbey, Gloucestershire",
+        "latitude": 51.953333,
+        "longitude": -1.966944
+    },
+    {
+        "number": 153,
+        "title": "Abbey of Saint Mary, Tewkesbury",
+        "house": "Tewkesbury Abbey, Gloucestershire",
+        "latitude": 51.990278,
+        "longitude": -2.160556
+    },
+    {
+        "number": 154,
+        "title": "Priory of Saint Mary, near Gloucester",
+        "house": "Llanthony Secunda Priory, Gloucestershire",
+        "latitude": 51.86,
+        "longitude": -2.257
+    },
+    {
+        "number": 155,
+        "title": "Priory of Saint Oswald King and Martyr, Gloucester",
+        "house": "St Oswald's Priory, Gloucestershire",
+        "latitude": 51.8694,
+        "longitude": -2.2478
+    },
+    {
+        "number": 156,
+        "title": "Abbey of Saint Mary, Tintern",
+        "house": "Tintern Abbey, Monmouthshire",
+        "latitude": 51.697,
+        "longitude": -2.677
+    },
+    {
+        "number": 157,
+        "title": "Abbey and Cathedral Church of Saint Peter, Gloucester",
+        "house": "Gloucester Cathedral, Gloucestershire",
+        "latitude": 51.8675,
+        "longitude": -2.246667
+    },
+    {
+        "number": 158,
+        "title": "Abbey of Saint Mary, ?",
+        "house": "Deerhurst Abbey, Gloucestershire",
+        "latitude": 51.967871,
+        "longitude": -2.190197
+    },
+    {
+        "number": 159,
+        "title": "Priory of Saint Mary, Monmouth",
+        "house": "Monmouth Priory, Monmouthshire",
+        "latitude": 51.813556,
+        "longitude": -2.714139
+    },
+    {
+        "number": 160,
+        "title": "Priory of Saint James, Ewyas Harold",
+        "house": "Ewyas Harold Priory, Herefordshire",
+        "latitude": 51.954144895608906,
+        "longitude": -2.8974944102654328
+    },
+    {
+        "number": 161,
+        "title": "Priory of Saint Mary Magdalene, Davington",
+        "house": "Davington Priory, Kent",
+        "latitude": 51.319444,
+        "longitude": 0.884444
+    },
+    {
+        "number": 162,
+        "title": "Abbey of Saint Mary and Saint Thomas, Langdon",
+        "house": "West Langdon Abbey, Kent",
+        "latitude": 51.173611,
+        "longitude": 1.330278
+    },
+    {
+        "number": 163,
+        "title": "Priory of Saint Martin, Dover",
+        "house": "Dover Priory, Kent",
+        "latitude": 51.126389,
+        "longitude": 1.306667
+    },
+    {
+        "number": 164,
+        "title": "Saint Mary and Saint Eanswithe, Folkestone",
+        "house": "Folkestone Priory, Kent",
+        "latitude": 51.079444,
+        "longitude": 1.181667
+    },
+    {
+        "number": 165,
+        "title": "Priory of St John the Evangelist, Monks Horton",
+        "house": "(Monks) Horton Priory, Kent",
+        "latitude": 51.11447550424673,
+        "longitude": 1.0075976569268168
+    },
+    {
+        "number": 166,
+        "title": "Priory of Saint",
+        "house": "Tonbridge Priory, Kent",
+        "latitude": 51.1925,
+        "longitude": 0.271944
+    },
+    {
+        "number": 167,
+        "title": "Abbey of Saint Mary, Bayham",
+        "house": "Bayham Abbey, Kent",
+        "latitude": 51.103889,
+        "longitude": 0.355361
+    },
+    {
+        "number": 168,
+        "title": "Abbey of Saint Mary Magdalene, Combwell",
+        "house": "Combwell Abbey (Priory), Kent",
+        "latitude": 51.073889,
+        "longitude": 0.433611
+    },
+    {
+        "number": 169,
+        "title": "Abbey of Saint Mary, Robertsbridge",
+        "house": "Robertsbridge Abbey, Sussex",
+        "latitude": 50.990587,
+        "longitude": 0.490791
+    },
+    {
+        "number": 170,
+        "title": "Priory of the Holy Trinity, Hastings",
+        "house": "Hastings Priory, Sussex",
+        "latitude": 50.856146,
+        "longitude": 0.576882
+    },
+    {
+        "number": 171,
+        "title": "Abbey of Saint Martin, Battle",
+        "house": "Battle Abbey, Sussex",
+        "latitude": 50.915,
+        "longitude": 0.4858
+    },
+    {
+        "number": 172,
+        "title": "Priory of Saint Pancras, Lewes",
+        "house": "Lewes Priory, Sussex",
+        "latitude": 50.868147,
+        "longitude": 0.008231
+    },
+    {
+        "number": 173,
+        "title": "Priory of Saint Peter, Sele",
+        "house": "Sele Priory, Sussex",
+        "latitude": 50.8875,
+        "longitude": -0.305556
+    },
+    {
+        "number": 174,
+        "title": "Holy Cross, Hardham",
+        "house": "Hardham Priory, Sussex",
+        "latitude": 50.9441,
+        "longitude": -0.5291
+    },
+    {
+        "number": 175,
+        "title": "Hospital of Saint Mary Magdalene of the Meadow, Chichester",
+        "house": "St Mary's Hospital, Chichester, Sussex",
+        "latitude": 50.836565912097846,
+        "longitude": -0.778488758545465
+    },
+    {
+        "number": 176,
+        "title": "Priory of Saint Mary and Saint Blaise, Boxgrove",
+        "house": "Boxgrove Priory, Sussex",
+        "latitude": 50.8605,
+        "longitude": -0.711028
+    },
+    {
+        "number": 177,
+        "title": "Abbey of Saint Mary and Saint John the Baptist, Dureford",
+        "house": "Dureford Abbey, Sussex",
+        "latitude": 51.004,
+        "longitude": -0.892
+    },
+    {
+        "number": 178,
+        "title": "Priory of Saint Mary, Southwick",
+        "house": "Southwick Priory, Hampshire",
+        "latitude": 50.872182005727154,
+        "longitude": -1.1071434456602804
+    },
+    {
+        "number": 179,
+        "title": "Abbey of Saint Peter and Saint Grimbald, Hyde Abbey (Winchester)",
+        "house": "Hyde Abbey, Winchester, Hampshire",
+        "latitude": 51.0686,
+        "longitude": -1.3143
+    },
+    {
+        "number": 180,
+        "title": "Abbey of Saint Mary and Saint Eadburg (Nunnaminster)",
+        "house": "St Mary's Abbey (Nunnaminster), Winchester, Hampshire",
+        "latitude": 51.0608,
+        "longitude": -1.3095
+    },
+    {
+        "number": 181,
+        "title": "Priory of the Holy Apostles Peter and Paul and Saint Swithun, Old Minster Winchester",
+        "house": "Priory of Saint Swithun (Old Minster), Winchester, Hampshire",
+        "latitude": 51.0613,
+        "longitude": -1.3134
+    },
+    {
+        "number": 182,
+        "title": "Abbey of Saint-Denis, Saint-Denis",
+        "house": "Abbaye royale de Saint-Denis, Saint-Denis, Paris",
+        "latitude": 48.935556,
+        "longitude": 2.359722
+    },
+    {
+        "number": 183,
+        "title": "Abbey of Saint Cross and Saint Peter, Wherwell",
+        "house": "Wherwell Abbey, Hampshire",
+        "latitude": 51.165556,
+        "longitude": -1.441667
+    },
+    {
+        "number": 184,
+        "title": "Abbey of Saint Mary and Saint Edith, Wilton",
+        "house": "Wilton Abbey, Wiltshire",
+        "latitude": 51.0781,
+        "longitude": -1.856
+    },
+    {
+        "number": 185,
+        "title": "Priory of Saint Mary, Ivychurch",
+        "house": "Ivychurch Priory, Wiltshire",
+        "latitude": 51.0481,
+        "longitude": -1.7412
+    },
+    {
+        "number": 186,
+        "title": "Priory of Saint Mary and Saint Michael, Breamore",
+        "house": "Breamore Priory, Wiltshire",
+        "latitude": 50.97085,
+        "longitude": -1.78419
+    },
+    {
+        "number": 187,
+        "title": "Priory of the Holy Trinity, Twynham",
+        "house": "Christchurch (Twynham) Priory, Dorset (formerly Hampshire)",
+        "latitude": 50.7319,
+        "longitude": -1.77466
+    },
+    {
+        "number": 188,
+        "title": "Abbey of Saint Mary and Saint Edward, Shaftesbury",
+        "house": "Shaftesbury Abbey, Dorset",
+        "latitude": 51.0053,
+        "longitude": -2.1986
+    },
+    {
+        "number": 189,
+        "title": "Abbey of Saint Mary, Bruton",
+        "house": "Bruton Abbey, Somerset",
+        "latitude": 51.111,
+        "longitude": -2.452
+    },
+    {
+        "number": 190,
+        "title": "Priory of Saint Mary and All Saints, West Acre",
+        "house": "West Acre Priory, Norfolk",
+        "latitude": 52.703,
+        "longitude": 0.633
+    },
+    {
+        "number": 191,
+        "title": "Priory of Saint Mary, Castle Acre",
+        "house": "Castle Acre Priory, Norfolk",
+        "latitude": 52.700528,
+        "longitude": 0.683556
+    },
+    {
+        "number": 192,
+        "title": "Priory of Saint Mary, Rudham",
+        "house": "Coxford (Broomsthorpe) Priory, East Rudham, Norfolk",
+        "latitude": 52.827,
+        "longitude": 0.7417
+    },
+    {
+        "number": 193,
+        "title": "Priory of Saint Mary, Walsingham",
+        "house": "Walsingham Priory, Norfolk",
+        "latitude": 52.8936,
+        "longitude": 0.8757
+    },
+    {
+        "number": 194,
+        "title": "Priory of Saint Andrew, Bromholm",
+        "house": "Bromholm Priory (Bacton Abbey), Norfolk",
+        "latitude": 52.844479,
+        "longitude": 1.487463
+    },
+    {
+        "number": 195,
+        "title": "Priory of Saint Augustine, Hickling",
+        "house": "Hickling Priory, Norfolk",
+        "latitude": 52.7669,
+        "longitude": 1.583
+    },
+    {
+        "number": 196,
+        "title": "Abbey of Saint Benet, Hulme",
+        "house": "St Benet's at Holme (Hulme), Norfolk",
+        "latitude": 52.6864,
+        "longitude": 1.5247
+    },
+    {
+        "number": 197,
+        "title": "Abbey of Saint Mary, Langley",
+        "house": "Langley Abbey, Norfolk",
+        "latitude": 52.5721,
+        "longitude": 1.4854
+    },
+    {
+        "number": 198,
+        "title": "Priory of Saint Faith, Horsham",
+        "house": "Horsham Saint Faith Priory, Norfolk",
+        "latitude": 52.68884530214938,
+        "longitude": 1.277639650611983
+    },
+    {
+        "number": 199,
+        "title": "Cathedral and Priory of the Holy Trinity, Norwich",
+        "house": "Norwich Cathedral, Norfolk",
+        "latitude": 52.631944,
+        "longitude": 1.301111
+    },
+    {
+        "number": 200,
+        "title": "Priory of Saint Mary, Carrow",
+        "house": "Carrow Priory (Abbey), Norfolk",
+        "latitude": 52.618,
+        "longitude": 1.310806
+    },
+    {
+        "number": 201,
+        "title": "Priory of Saint Peter, Eye",
+        "house": "Eye Priory, Suffolk",
+        "latitude": 52.322639,
+        "longitude": 1.156111
+    },
+    {
+        "number": 202,
+        "title": "Priory of Saint Mary and Saint Andrew, Redlingfield",
+        "house": "Redlingfield Priory, Suffolk",
+        "latitude": 52.290686327510485,
+        "longitude": 1.2045145460009008
+    },
+    {
+        "number": 203,
+        "title": "Saint Mary del Herst",
+        "house": "",
+        "latitude": null,
+        "longitude": null
+    },
+    {
+        "number": 204,
+        "title": "Priory of Saint Peter, Wangford",
+        "house": "Wangford Priory, Suffolk",
+        "latitude": 52.3546,
+        "longitude": 1.6201
+    },
+    {
+        "number": 205,
+        "title": "Priory of Saint Mary, Blythburgh",
+        "house": "Blythburgh Priory, Suffolk",
+        "latitude": 52.3217,
+        "longitude": 1.5965
+    },
+    {
+        "number": 206,
+        "title": "Abbey of Saint Mary, Leiston",
+        "house": "Leiston Abbey, Suffolk",
+        "latitude": 52.2214,
+        "longitude": 1.5776
+    },
+    {
+        "number": 207,
+        "title": "Abbey of Saint Mary, Sibton",
+        "house": "Sibton Abbey, Suffolk",
+        "latitude": 52.2756,
+        "longitude": 1.4656
+    },
+    {
+        "number": 208,
+        "title": "Priory of Saint Mary, Snape",
+        "house": "Snape Priory, Suffolk",
+        "latitude": 52.168379,
+        "longitude": 1.493951
+    },
+    {
+        "number": 209,
+        "title": "Priory of Saint Mary, Campsea Ashe",
+        "house": "Campsey Priory, Suffolk",
+        "latitude": 52.1396,
+        "longitude": 1.3865
+    },
+    {
+        "number": 210,
+        "title": "Abbey of Saint Mary, Newbo",
+        "house": "Newbo Abbey, Lincolnshire",
+        "latitude": 52.1396,
+        "longitude": 1.3865
+    },
+    {
+        "number": 211,
+        "title": "Priory of Saint Mary, Butley",
+        "house": "Butley Priory, Suffolk",
+        "latitude": 52.091,
+        "longitude": 1.465
+    },
+    {
+        "number": 212,
+        "title": "Priory of Saint Felix, Walton",
+        "house": "Felixstowe (Walton) Priory, Suffolk",
+        "latitude": 51.973254,
+        "longitude": 1.343044
+    },
+    {
+        "number": 213,
+        "title": "Priory of the Apostles Peter and Paul, Ipswich",
+        "house": "St Peter and Paul Priory, Ipswich, Suffolk",
+        "latitude": 52.0532888264681,
+        "longitude": 1.1545638641213867
+    },
+    {
+        "number": 214,
+        "title": "Priory of Saint Mary, Wix",
+        "house": "Wix Priory, Essex",
+        "latitude": 51.917768,
+        "longitude": 1.144635
+    },
+    {
+        "number": 215,
+        "title": "Priory of the Holy Trinity, Kirkham",
+        "house": "Kirkham Priory, North Yorkshire",
+        "latitude": 54.0829,
+        "longitude": -0.876675
+    },
+    {
+        "number": 216,
+        "title": "Priory of the Apostles Peter and Paul and Saint Osyth virgin and martyr, Saint Osyth",
+        "house": "St Osyth's Priory, Essex",
+        "latitude": 51.7992,
+        "longitude": 1.0749
+    },
+    {
+        "number": 217,
+        "title": "Abbey of Saint James, Waterbeach",
+        "house": "Denny (Denney) Abbey, Cambridgeshire",
+        "latitude": 52.293559,
+        "longitude": 0.186542
+    },
+    {
+        "number": 218,
+        "title": "Priory of Saint Mary, Bullington",
+        "house": "Bullington Priory, Lincolnshire",
+        "latitude": 53.275422,
+        "longitude": -0.351087
+    },
+    {
+        "number": 219,
+        "title": "Priory of Saint Mary and Saint Radegund, Cambridge",
+        "house": "St Radegund's Priory, Cambridge",
+        "latitude": 52.209083,
+        "longitude": 0.123528
+    },
+    {
+        "number": 220,
+        "title": "Cathedral Church of Saint Peter and Saint Ætheldreda, Ely",
+        "house": "Ely Cathedral, Cambridgeshire",
+        "latitude": 52.398611,
+        "longitude": 0.263889
+    },
+    {
+        "number": 221,
+        "title": "Priory of Saint Ivo, Saint Ives",
+        "house": "St Ives Priory, Cambridgeshire",
+        "latitude": 52.322,
+        "longitude": -0.0721
+    },
+    {
+        "number": 222,
+        "title": "Priory of Saint Mary, Huntingdon",
+        "house": "Huntingdon Priory, Cambridgeshire",
+        "latitude": 52.333,
+        "longitude": -0.183
+    },
+    {
+        "number": 223,
+        "title": "Abbey of Saint Benedict, Ramsey",
+        "house": "Ramsey Abbey, Cambridgeshire",
+        "latitude": 52.448333,
+        "longitude": -0.100833
+    },
+    {
+        "number": 224,
+        "title": "Abbey of Saint Peter, Peterborough",
+        "house": "Cathedral Church of Saint Peter, Saint Paul and Saint Andrew,\n                                           Peterborough, Cambridgeshire",
+        "latitude": 52.5725,
+        "longitude": -0.238889
+    },
+    {
+        "number": 225,
+        "title": "Abbey of Saint Mary, Thorney",
+        "house": "Thorney Abbey, Cambridgeshire",
+        "latitude": 52.6204,
+        "longitude": -0.1072
+    },
+    {
+        "number": 226,
+        "title": "Abbey of Saint Guthlac, Crowland",
+        "house": "Crowland (Croyland) Abbey, Lincolnshire",
+        "latitude": 52.676389,
+        "longitude": -0.165278
+    },
+    {
+        "number": 227,
+        "title": "Priory of Saint Mary and Saint Nicholas, Spalding",
+        "house": "Spalding Priory, Lincolnshire",
+        "latitude": 52.78580606289825,
+        "longitude": -0.15164518272284744
+    },
+    {
+        "number": 228,
+        "title": "Abbey of Saint Mary, Swineshead",
+        "house": "Swineshead Abbey, Lincolnshire",
+        "latitude": 52.94869,
+        "longitude": -0.142763
+    },
+    {
+        "number": 229,
+        "title": "Priory of Saint James, Freiston",
+        "house": "Freiston Priory, Lincolnshire",
+        "latitude": 52.9739,
+        "longitude": 0.0506
+    },
+    {
+        "number": 230,
+        "title": "Priory of of Saint Peter, Markby",
+        "house": "Markby Priory, Lincolnshire",
+        "latitude": 53.28478,
+        "longitude": 0.2299
+    },
+    {
+        "number": 231,
+        "title": "Priory of Saint Mary, Greenfield",
+        "house": "Greenfield Priory, Lincolnshire",
+        "latitude": 53.27918,
+        "longitude": 0.147045
+    },
+    {
+        "number": 232,
+        "title": "Priory of Saint Mary, Legbourne",
+        "house": "Legbourne Priory, Lincolnshire",
+        "latitude": 53.3372,
+        "longitude": 0.043143
+    },
+    {
+        "number": 233,
+        "title": "Priory of Saint Mary, Alvingham",
+        "house": "Alvingham Priory, Lincolnshire",
+        "latitude": 53.40175,
+        "longitude": 0.05614
+    },
+    {
+        "number": 234,
+        "title": "Abbey of Saint Mary, Louth Park",
+        "house": "Louth Park Abbey, Lincolnshire",
+        "latitude": 53.37657,
+        "longitude": 0.027
+    },
+    {
+        "number": 235,
+        "title": "Abbey of Saint Mary and Saint Laurence, Revesby",
+        "house": "Revesby Abbey, Lincolnshire",
+        "latitude": 53.128333,
+        "longitude": -0.060278
+    },
+    {
+        "number": 236,
+        "title": "Abbey of Saint Mary, Kirkstead",
+        "house": "Kirkstead Abbey, Lincolnshire",
+        "latitude": 53.138463,
+        "longitude": -0.223131
+    },
+    {
+        "number": 237,
+        "title": "Priory of Saint Mary, Stixwould",
+        "house": "Stixwould Priory, Lincolnshire",
+        "latitude": 53.178692,
+        "longitude": -0.247281
+    },
+    {
+        "number": 238,
+        "title": "Abbey of Saint Mary, Tupholme",
+        "house": "Tupholme Abbey, Lincolnshire",
+        "latitude": 53.199,
+        "longitude": -0.288
+    },
+    {
+        "number": 239,
+        "title": "Abbey of Saint Oswald, Bardney",
+        "house": "Bardney Abbey, Lincolnshire",
+        "latitude": 53.2204,
+        "longitude": -0.3336
+    },
+    {
+        "number": 240,
+        "title": "Abbey of Saint Mary, Maltby",
+        "house": "Roche Abbey, South Yorkshire",
+        "latitude": 53.4025,
+        "longitude": -1.1834
+    },
+    {
+        "number": 241,
+        "title": "Priory of Saint Mary and Saint Andrew, Stainfield",
+        "house": "Stainfield Priory, Lincolnshire",
+        "latitude": 53.24426,
+        "longitude": -0.33663
+    },
+    {
+        "number": 242,
+        "title": "Priory of Saint Mary, Oxney",
+        "house": "Oxney Priory, Cambridgeshire",
+        "latitude": 52.59628405354008,
+        "longitude": -0.19361387390738588
+    },
+    {
+        "number": 243,
+        "title": "Priory of Saint Mary, Sixhills",
+        "house": "Sixhills Priory, Lincolnshire",
+        "latitude": 53.3677120930171,
+        "longitude": -0.24412100632010486
+    },
+    {
+        "number": 244,
+        "title": "Priory of Saint Mary, North Ormsby",
+        "house": "North Ormsby Priory, Lincolnshire",
+        "latitude": 53.419008,
+        "longitude": -0.06488
+    },
+    {
+        "number": 245,
+        "title": "Abbey of Saint Mary, Humberston",
+        "house": "Humberston Abbey, Lincolnshire",
+        "latitude": 53.53406,
+        "longitude": -0.02596
+    },
+    {
+        "number": 246,
+        "title": "Abbey of Saint Augustine and Saint Olaf, Grimsby",
+        "house": "Wellow Abbey, Lincolnshire",
+        "latitude": 53.56005787010208,
+        "longitude": -0.08577057011769382
+    },
+    {
+        "number": 247,
+        "title": "Priory of Saint Mary, Cotham",
+        "house": "(Nun )Cotham Priory, Lincolnshire",
+        "latitude": 53.58463,
+        "longitude": -0.25701
+    },
+    {
+        "number": 248,
+        "title": "Abbey of Saint Martial, Newsham",
+        "house": "Newsham (Newhouse) Abbey, Lincolnshire",
+        "latitude": 53.604284,
+        "longitude": -0.298081
+    },
+    {
+        "number": 249,
+        "title": "Abbey of Saint Mary, Thornton",
+        "house": "Thornton Abbey, Lincolnshire",
+        "latitude": 53.655,
+        "longitude": -0.3098
+    },
+    {
+        "number": 250,
+        "title": "Hospital of Saint Mary and Saint Edmund, Elsham",
+        "house": "Elsham Priory, Lincolnshire",
+        "latitude": 53.5941,
+        "longitude": -0.4461
+    },
+    {
+        "number": 251,
+        "title": "Priory of the Holy Trinity, Newstead-on-Ancholme",
+        "house": "Newstead-on-Ancholme Priory, Lincolnshire",
+        "latitude": 53.5271,
+        "longitude": -0.49351
+    },
+    {
+        "number": 252,
+        "title": "Priory of Saint Mary, Thornholme",
+        "house": "Thornholme Priory, Lincolnshire",
+        "latitude": 53.600556,
+        "longitude": -0.5425
+    },
+    {
+        "number": 253,
+        "title": "Priory of Saint Mary, Gokewell",
+        "house": "Gokewell Priory, Lincolnshire",
+        "latitude": 53.5807,
+        "longitude": -0.5805
+    },
+    {
+        "number": 254,
+        "title": "Abbey of Saint Mary, Meaux",
+        "house": "Meaux Abbey, East Riding of Yorkshire",
+        "latitude": 53.83938,
+        "longitude": -0.34193
+    },
+    {
+        "number": 255,
+        "title": "Priory of Saint Mary, Swine",
+        "house": "Swine Priory, Yorkshire",
+        "latitude": 53.806268,
+        "longitude": -0.27907
+    },
+    {
+        "number": 256,
+        "title": "Priory of Saint Helen and Saint Mary Magdalene, Nunkeeling",
+        "house": "Nunkeeling Priory, East Riding of Yorkshire",
+        "latitude": 53.931268,
+        "longitude": -0.261899
+    },
+    {
+        "number": 257,
+        "title": "Priory of Saint Mary, Bridlington",
+        "house": "Bridlington Priory, East Riding of Yorkshire",
+        "latitude": 54.09431,
+        "longitude": -0.20178
+    },
+    {
+        "number": 258,
+        "title": "Priory of Saint Mary, Wykeham",
+        "house": "Wykeham Priory, North Yorkshire",
+        "latitude": 54.22467,
+        "longitude": -0.519531
+    },
+    {
+        "number": 259,
+        "title": "Priory of Saint Mary, Yedingham",
+        "house": "Yedingham Priory, North Yorkshire",
+        "latitude": 54.206767,
+        "longitude": -0.628267
+    },
+    {
+        "number": 260,
+        "title": "Priory of Saint Mary, Watton",
+        "house": "Watton Priory, East Riding of Yorkshire",
+        "latitude": 53.9342,
+        "longitude": -0.4426
+    },
+    {
+        "number": 261,
+        "title": "Priory of Saint James, Warter",
+        "house": "Warter Priory, East Riding of Yorkshire",
+        "latitude": 53.93479,
+        "longitude": -0.70382
+    },
+    {
+        "number": 262,
+        "title": "Abbey of Saint Mary, Woburn",
+        "house": "Woburn Abbey, Bedfordshire",
+        "latitude": 51.9831,
+        "longitude": -0.5968
+    },
+    {
+        "number": 263,
+        "title": "Priory of Saint Mary, Marton",
+        "house": "Marton Priory, North Yorkshire",
+        "latitude": 54.117944,
+        "longitude": -1.107694
+    },
+    {
+        "number": 264,
+        "title": "Priory of Saint John (the Evangelist), Moxby",
+        "house": "Moxby Priory, Marton-cum-Moxby, North Yorkshire",
+        "latitude": 54.094972,
+        "longitude": -1.089889
+    },
+    {
+        "number": 265,
+        "title": "Priory of Saint Mary, Newburgh",
+        "house": "Newburgh Priory, North Yorkshire",
+        "latitude": 54.181111,
+        "longitude": -1.173056
+    },
+    {
+        "number": 266,
+        "title": "Abbey of Saint Mary, Byland",
+        "house": "Byland Abbey, North Yorkshire",
+        "latitude": 54.2031,
+        "longitude": -1.1592
+    },
+    {
+        "number": 267,
+        "title": "Abbey of Saint Mary, Rievaulx",
+        "house": "Rievaulx Abbey, North Yorkshire",
+        "latitude": 54.2575,
+        "longitude": -1.116667
+    },
+    {
+        "number": 268,
+        "title": "Priory of Saint Mary, Keldholme",
+        "house": "Keldholme Priory, North Yorkshire",
+        "latitude": 54.266361,
+        "longitude": -0.914722
+    },
+    {
+        "number": 269,
+        "title": "Abbey of Saint Peter and Saint Hild",
+        "house": "Whitby Abbey, North Yorkshire",
+        "latitude": 54.489,
+        "longitude": -0.608
+    },
+    {
+        "number": 270,
+        "title": "Priory of Saint Mary, Guisborough",
+        "house": "Gisborough Priory, Guisborough, North Yorkshire",
+        "latitude": 54.536267,
+        "longitude": -1.048064
+    },
+    {
+        "number": 271,
+        "title": "Priory and Cathedral Church of Saint Cuthbert, Durham",
+        "house": "Durham Cathedral, County Durham",
+        "latitude": 54.773611,
+        "longitude": -1.576111
+    },
+    {
+        "number": 272,
+        "title": "Priory of Saint Godric, Finchale",
+        "house": "Finchale Priory, County Durham",
+        "latitude": 54.818121,
+        "longitude": -1.540358
+    },
+    {
+        "number": 273,
+        "title": "Priory of Saint Andrew, Hexham",
+        "house": "Priory of St Andrew, Hexham, Northumberland",
+        "latitude": 54.972,
+        "longitude": -2.103
+    },
+    {
+        "number": 274,
+        "title": "Abbey of Saint Mary, Newminster",
+        "house": "Newminster Abbey, Northumberland",
+        "latitude": 55.166389,
+        "longitude": -1.704444
+    },
+    {
+        "number": 275,
+        "title": "Priory of Saint Peter, Brinkburn",
+        "house": "Brinkburn Priory, Northumberland",
+        "latitude": 55.279,
+        "longitude": -1.817
+    },
+    {
+        "number": 276,
+        "title": "Abbey of Saint Mary, Alnwick",
+        "house": "Alnwick Abbey, Northumberland",
+        "latitude": 55.41985,
+        "longitude": -1.71914
+    },
+    {
+        "number": 279,
+        "title": "Priory of the Holy Rood, Edinburgh",
+        "house": "Holyrood Abbey, Edinburgh",
+        "latitude": 55.9531,
+        "longitude": -3.1716
+    },
+    {
+        "number": 280,
+        "title": "Abbey of Saint Mary, Coggeshall",
+        "house": "Coggeshall Abbey, Essex",
+        "latitude": 51.869167,
+        "longitude": 0.6925
+    },
+    {
+        "number": 281,
+        "title": "Priory Church of Saint Mary, Newbattle",
+        "house": "Newbattle Abbey, Midlothian",
+        "latitude": 55.882778,
+        "longitude": -3.067222
+    },
+    {
+        "number": 282,
+        "title": "Abbey of Saint Mary, Melrose",
+        "house": "Melrose Abbey, Roxburgshire",
+        "latitude": 55.598889,
+        "longitude": -2.717778
+    },
+    {
+        "number": 283,
+        "title": "Abbey of Saint Mary at Dryburgh",
+        "house": "Dryburgh Abbey, Berwickshire",
+        "latitude": 55.577083,
+        "longitude": -2.649444
+    },
+    {
+        "number": 284,
+        "title": "Abbey of Saint Mary, Kelso",
+        "house": "Kelso Abbey, Roxburgshire",
+        "latitude": 55.597222,
+        "longitude": -2.433056
+    },
+    {
+        "number": 285,
+        "title": "Saint Mary and Saint Cuthbert",
+        "house": "?",
+        "latitude": null,
+        "longitude": null
+    },
+    {
+        "number": 286,
+        "title": "Priory of Saint Mary, Coldstream",
+        "house": "Coldstream Priory, Berwickshire",
+        "latitude": 55.650269630397,
+        "longitude": -2.2498651144505777
+    },
+    {
+        "number": 287,
+        "title": "Abbey of Saint Mary, Jedburgh",
+        "house": "Jedburgh Abbey, Roxburghshire",
+        "latitude": 55.4761,
+        "longitude": -2.5536
+    },
+    {
+        "number": 288,
+        "title": "Priory of Saint Mary, Carlisle",
+        "house": "Carlisle Cathedral, Cumbria",
+        "latitude": 54.894722,
+        "longitude": -2.938611
+    },
+    {
+        "number": 289,
+        "title": "Abbey of Saint John the Baptist, Egglestone",
+        "house": "Eggleston Abbey, County Durham",
+        "latitude": 54.53114,
+        "longitude": -1.90725
+    },
+    {
+        "number": 290,
+        "title": "Abbey of Saint Agatha, Easby",
+        "house": "Easby Abbey, Richmond, North Yorkshire",
+        "latitude": 54.397778,
+        "longitude": -1.716944
+    },
+    {
+        "number": 291,
+        "title": "Abbey of Saint Mary, Jervaulx",
+        "house": "Jervaulx Abbey, North Yorkshire",
+        "latitude": 54.266944,
+        "longitude": -1.738056
+    },
+    {
+        "number": 292,
+        "title": "Abbey of Saint Mary at Fountains",
+        "house": "Fountains Abbey, North Yorkshire",
+        "latitude": 54.109722,
+        "longitude": -1.581389
+    },
+    {
+        "number": 293,
+        "title": "Abbey of Saint Mary, York",
+        "house": "St Mary's Abbey, York, North Yorkshire",
+        "latitude": 53.961389,
+        "longitude": -1.088056
+    },
+    {
+        "number": 294,
+        "title": "Priory of Saint Mary and Saint John the Evangelist at (Nun) Appleton",
+        "house": "Nun Appleton Priory, Appleton Roebuck, North Yorkshire",
+        "latitude": 53.8525,
+        "longitude": -1.156111
+    },
+    {
+        "number": 295,
+        "title": "Abbey of Saint Germain, Selby",
+        "house": "Selby Abbey, North Yorkshire",
+        "latitude": 53.784444,
+        "longitude": -1.068056
+    },
+    {
+        "number": 296,
+        "title": "Priory of Saint Nicholas, Drax",
+        "house": "Drax Priory, North Yorkshire",
+        "latitude": 53.74875,
+        "longitude": -0.989472
+    },
+    {
+        "number": 297,
+        "title": "Priory of Saint John the Evangelist, Pontefract",
+        "house": "Pontefract Priory, North Yorkshire",
+        "latitude": 53.701667,
+        "longitude": -1.3075
+    },
+    {
+        "number": 298,
+        "title": "Priory of Saint Oswald, Nostell",
+        "house": "Nostell Priory, West Yorkshire",
+        "latitude": 53.65285931060412,
+        "longitude": -1.390984092119593
+    },
+    {
+        "number": 299,
+        "title": "Priory of Saint Mary Magdalene, Monk Bretton (near Lundwood)",
+        "house": "Monk Bretton Priory, South Yorkshire",
+        "latitude": 53.554013,
+        "longitude": -1.438372
+    },
+    {
+        "number": 300,
+        "title": "Priory of Saint Mary, Hampole",
+        "house": "Hampole Priory, South Yorkshire",
+        "latitude": 53.588,
+        "longitude": -1.237222
+    },
+    {
+        "number": 301,
+        "title": "Abbey of Saint Mary, Roche",
+        "house": "Roche Abbey, South Yorkshire",
+        "latitude": 53.4025,
+        "longitude": -1.1834
+    },
+    {
+        "number": 302,
+        "title": "Priory of Saint Mary, Blyth",
+        "house": "Blyth Priory, Nottinghamshire",
+        "latitude": 53.378826,
+        "longitude": -1.063458
+    },
+    {
+        "number": 303,
+        "title": "Priory of Saint Mary and Saint Cuthbert, Worksop",
+        "house": "Worksop Priory, Nottinghamshire",
+        "latitude": 53.303611,
+        "longitude": -1.115556
+    },
+    {
+        "number": 304,
+        "title": "Abbey of Saint James the Apostle, Welbeck",
+        "house": "Welbeck Abbey, Nottinghamshire",
+        "latitude": 53.26215,
+        "longitude": -1.156029
+    },
+    {
+        "number": 305,
+        "title": "Abbey of Saint Mary at Rufford",
+        "house": "Rufford Abbey, Nottinghamshire",
+        "latitude": 53.175278,
+        "longitude": -1.035556
+    },
+    {
+        "number": 306,
+        "title": "Priory of Saint Mary, Newstead",
+        "house": "Newstead Priory, Nottinghamshire",
+        "latitude": 53.078333,
+        "longitude": -1.1925
+    },
+    {
+        "number": 307,
+        "title": "Priory of the Holy Trinity at Lenton",
+        "house": "Lenton Priory, Nottinghamshire",
+        "latitude": 52.943611,
+        "longitude": -1.178611
+    },
+    {
+        "number": 308,
+        "title": "Priory Church of Saint Peter at Thurgarton",
+        "house": "Thurgarton Priory, Nottinghamshire",
+        "latitude": 53.035278,
+        "longitude": -0.969722
+    },
+    {
+        "number": 309,
+        "title": "Priory of Saint Mary at Shelford",
+        "house": "Shelford Priory, Nottinghamshire",
+        "latitude": 52.9841,
+        "longitude": -1.0
+    },
+    {
+        "number": 310,
+        "title": "Abbey of Saint Mary, Vaudey",
+        "house": "Vaudey (Vandey) Abbey, Lincolnshire",
+        "latitude": 52.782222,
+        "longitude": -0.464444
+    },
+    {
+        "number": 311,
+        "title": "Abbey of Saint Peter and Saint Paul, Bourne",
+        "house": "Bourne Abbey, Lincolnshire",
+        "latitude": 52.7663,
+        "longitude": -0.3756
+    },
+    {
+        "number": 312,
+        "title": "Priory of Saint Mary and Saint Michael, Stamford",
+        "house": "Stamford St Michael's Priory, Cambridgeshire",
+        "latitude": null,
+        "longitude": null
+    },
+    {
+        "number": 313,
+        "title": "Abbey of Saint Mary, Warden",
+        "house": "Warden (Wardon) Abbey, Bedfordshire",
+        "latitude": 52.081389,
+        "longitude": -0.363333
+    },
+    {
+        "number": 314,
+        "title": "Priory of Saint Mary, Chicksands",
+        "house": "Chicksands Priory, Bedfordshire",
+        "latitude": 52.0407,
+        "longitude": -0.366068
+    },
+    {
+        "number": 315,
+        "title": "Priory of Saint Peter, Dunstable",
+        "house": "Dunstable Priory, Bedfordshire",
+        "latitude": 51.886,
+        "longitude": -0.5176
+    },
+    {
+        "number": 316,
+        "title": "Priory of Saint Giles, Flamstead",
+        "house": "Flamstead Priory, Hertfordshire",
+        "latitude": 51.81926055963611,
+        "longitude": -0.48412702008647984
+    },
+    {
+        "number": 317,
+        "title": "Abbey of Saint Mary, Thame",
+        "house": "Thame Abbey, Oxfordshire",
+        "latitude": 51.727916,
+        "longitude": -0.963279
+    },
+    {
+        "number": 318,
+        "title": "Priory of Saint Mary, Studley",
+        "house": "Studley Priory, Oxfordshire",
+        "latitude": 51.805448,
+        "longitude": -1.13464
+    },
+    {
+        "number": 319,
+        "title": "Abbey of Saint Mary, Eynsham",
+        "house": "Eynsham Abbey, Oxfordshire",
+        "latitude": 51.778611,
+        "longitude": -1.373889
+    },
+    {
+        "number": 320,
+        "title": "Abbey of Saint Mary and Saint John the Baptist, Godstow",
+        "house": "Godstow Abbey, Oxfordshire",
+        "latitude": null,
+        "longitude": null
+    },
+    {
+        "number": 321,
+        "title": "Abbey of Saint Mary, Osney",
+        "house": "Osney (Oseney) Abbey, Oxfordshire",
+        "latitude": 51.749722,
+        "longitude": -1.27
+    },
+    {
+        "number": 322,
+        "title": "Priory of Saint Frideswide, Oxford",
+        "house": "St Frideswide's (Oxford Cathedral) Priory, Oxfordshire",
+        "latitude": 51.75,
+        "longitude": -1.254722
+    },
+    {
+        "number": 323,
+        "title": "Priory of Saint Nicholas, Littlemore",
+        "house": "Littlemore (Sandford) Priory, Oxfordshire",
+        "latitude": 51.71661127479155,
+        "longitude": -1.2119685602179184
+    },
+    {
+        "number": 324,
+        "title": "Abbey of Saint Mary, Abingdon",
+        "house": "Abingdon Abbey, Oxfordshire",
+        "latitude": 51.670556,
+        "longitude": -1.275278
+    },
+    {
+        "number": 325,
+        "title": "Abbey of Saint Peter, Saint Paul and Saint Birinus, Dorchester",
+        "house": "Dorchester Abbey, Oxfordshire",
+        "latitude": 51.6437,
+        "longitude": -1.1644
+    },
+    {
+        "number": 326,
+        "title": "Abbey of Saint Mary, Reading",
+        "house": "Reading Abbey, Berkshire",
+        "latitude": 51.456389,
+        "longitude": -0.965
+    },
+    {
+        "number": 327,
+        "title": "Abbey of Saint Mary, Medmenham",
+        "house": "Medmenham Abbey, Buckinghamshire",
+        "latitude": 51.554,
+        "longitude": -0.838
+    },
+    {
+        "number": 328,
+        "title": "Priory of Saint Mary, Hurley",
+        "house": "Hurley Priory, Berkshire",
+        "latitude": 51.5496,
+        "longitude": -0.8097
+    },
+    {
+        "number": 329,
+        "title": "Priory of Saint Mary, (Little) Marlow",
+        "house": "Little Marlow Priory, Buckinghamshire",
+        "latitude": 51.5854,
+        "longitude": -0.7422
+    },
+    {
+        "number": 330,
+        "title": "Priory of Saint Peter, Leominster",
+        "house": "Leominster Priory, Herefordshire",
+        "latitude": 52.2293,
+        "longitude": -2.7359
+    },
+    {
+        "number": 331,
+        "title": "Abbey of Saint Mary, Missenden",
+        "house": "Missenden Abbey, Great Missenden, Buckinghamshire",
+        "latitude": 51.700759,
+        "longitude": -0.702853
+    },
+    {
+        "number": 332,
+        "title": "Priory of Saint Mary, Wymondley",
+        "house": "Wymondley Priory, Little Wymondley, Hertfordshire",
+        "latitude": 51.93638795946965,
+        "longitude": -0.2290736807909338
+    },
+    {
+        "number": 333,
+        "title": "Priory of Saint Thomas the Martyr, Royston",
+        "house": "Royston Priory, Cambridgeshire",
+        "latitude": 52.04785547600819,
+        "longitude": -0.020781784300336236
+    },
+    {
+        "number": 334,
+        "title": "Priory of Saint Andrew and Saint Giles, Barnwell",
+        "house": "Barnwell Priory, Cambridgeshire",
+        "latitude": 52.2096,
+        "longitude": 0.139
+    },
+    {
+        "number": 335,
+        "title": "Abbey of Saint Mary, Tilty",
+        "house": "Tilty Abbey, Essex",
+        "latitude": 51.915,
+        "longitude": 0.3258
+    },
+    {
+        "number": 336,
+        "title": "Priory of Saint John the Baptist, Latton",
+        "house": "Latton Priory, Essex",
+        "latitude": 51.7388,
+        "longitude": 0.1209
+    },
+    {
+        "number": 337,
+        "title": "Saint Mary Magdalene, Ankerwyke",
+        "house": "Ankerwycke Priory, Wraysbury, Berkshire",
+        "latitude": 51.4442,
+        "longitude": -0.5565
+    },
+    {
+        "number": 338,
+        "title": "Abbey of Saint Peter, Chertsey",
+        "house": "Chertsey Abbey, Surrey",
+        "latitude": 51.395,
+        "longitude": -0.5031
+    },
+    {
+        "number": 339,
+        "title": "Priory of Saint Mary, Merton",
+        "house": "Merton Priory, Surrey",
+        "latitude": 51.414517,
+        "longitude": -0.181272
+    },
+    {
+        "number": 340,
+        "title": "Priory of Saint Mary and Saint Sexburga, Sheppey",
+        "house": "Minster in Sheppey Priory (Abbey), Minster-on-Sea, Kent",
+        "latitude": 51.42228648909029,
+        "longitude": 0.812403265191143
+    },
+    {
+        "number": 341,
+        "title": "Abbey of Saint Radegund, near Dover",
+        "house": "St Radegund's Abbey, Kent",
+        "latitude": 51.131944,
+        "longitude": 1.250833
+    },
+    {
+        "number": 342,
+        "title": "Saint Mary and Saint Nicholas, Leeds (Kent)",
+        "house": "Leeds Priory, Kent",
+        "latitude": 51.247222,
+        "longitude": 0.611111
+    },
+    {
+        "number": 343,
+        "title": "Priory of the Holy Cross and Saint John the Baptist, Aconbury",
+        "house": "Aconbury Priory, Herefordshire",
+        "latitude": 51.9974,
+        "longitude": -2.7021
+    },
+    {
+        "number": 346,
+        "title": "Abbey of Saint Mary, Dore",
+        "house": "Dore Abbey, Herefordshire",
+        "latitude": 51.96778,
+        "longitude": -2.89368
+    },
+    {
+        "number": 347,
+        "title": "Abbey of Saint Mary, Pipewell",
+        "house": "Pipewell Abbey, Northamptonshire",
+        "latitude": 52.461747,
+        "longitude": -0.764312
+    },
+    {
+        "number": 348,
+        "title": "Priory of Saint Mary, Darley",
+        "house": "Darley Priory, Derbyshire",
+        "latitude": 52.94193852763432,
+        "longitude": -1.4767267938107864
+    },
+    {
+        "number": 349,
+        "title": "Priory of Saint Mary, Bromfield",
+        "house": "Bromfield Priory, Shropshire",
+        "latitude": 52.3869,
+        "longitude": -2.7633
+    },
+    {
+        "number": 350,
+        "title": "Priory of Saint Milburg, (Much) Wenlock",
+        "house": "Wenlock Priory, Much Wenlock, Shropshire",
+        "latitude": 52.59739,
+        "longitude": -2.55506
+    },
+    {
+        "number": 351,
+        "title": "Abbey of Saint Mary, Buildwas",
+        "house": "Buildwas Abbey, Shropshire",
+        "latitude": 52.6354,
+        "longitude": -2.5284
+    },
+    {
+        "number": 352,
+        "title": "Abbey of Saint Peter and Saint Paul, Shrewesbury",
+        "house": "Shrewesbury Abbey, Shropshire",
+        "latitude": 52.7075,
+        "longitude": -2.744167
+    },
+    {
+        "number": 353,
+        "title": "Abbey of Saint John the Evangelist, Haughmond",
+        "house": "Haughmond Abbey, Shropshire",
+        "latitude": 52.7324,
+        "longitude": -2.6801
+    },
+    {
+        "number": 354,
+        "title": "Abbey of Saint Mary, Combermere",
+        "house": "Combermere Abbey, Shropshire",
+        "latitude": 52.993611,
+        "longitude": -2.613889
+    },
+    {
+        "number": 355,
+        "title": "Priory of Saint Mary, Bolton",
+        "house": "Bolton Priory, North Yorkshire",
+        "latitude": 53.9825,
+        "longitude": -1.887222
+    },
+    {
+        "number": 356,
+        "title": "Abbey of Saint Mary, Garendon",
+        "house": "Garendon Abbey, Leicestershire",
+        "latitude": 52.7743,
+        "longitude": -1.2585
+    },
+    {
+        "number": 357,
+        "title": "Priory of Saint Mary and Saint Hardulph, Breedon",
+        "house": "Breedon Priory, Breedon-on-the-Hill, Leicestershire",
+        "latitude": 52.8063494485658,
+        "longitude": -1.3980534260951796
+    },
+    {
+        "number": 358,
+        "title": "Abbey of Saint Giles, Calke",
+        "house": "Calke Abbey, Derbyshire",
+        "latitude": 52.799722,
+        "longitude": -1.455833
+    },
+    {
+        "number": 359,
+        "title": "Priory of the Holy Trinity, Repton",
+        "house": "Repton Priory, Derbyshire",
+        "latitude": 52.8413,
+        "longitude": -1.5504
+    },
+    {
+        "number": 360,
+        "title": "Abbey of Saint Mary and Saint Edith, Polesworth",
+        "house": "Pollesworth Abbey, Warwickshire",
+        "latitude": 52.618825,
+        "longitude": -1.612228
+    },
+    {
+        "number": 361,
+        "title": "Priory of Saint Mary and Saint Nicholas, (Monks) Kirby",
+        "house": "Monks Kirby Priory, Warwickshire",
+        "latitude": 52.4444,
+        "longitude": -1.3199
+    },
+    {
+        "number": 362,
+        "title": "Priory of Saint John the Baptist, Launde",
+        "house": "Launde Priory",
+        "latitude": 52.630971,
+        "longitude": -0.82371
+    },
+    {
+        "number": 363,
+        "title": "Priory and Cathedral of Saint Andrew, Saint Andrews",
+        "house": "St Andrews Cathedral, St Andrews, Fife",
+        "latitude": 56.3394,
+        "longitude": -2.7875
+    },
+    {
+        "number": 364,
+        "title": "Abbey of Saint Margaret, Dunfermline",
+        "house": "Dunfermline Abbey, Fife",
+        "latitude": 56.0699,
+        "longitude": -3.4636
+    },
+    {
+        "number": 365,
+        "title": "Priory of Saint Mary, Semperingham",
+        "house": "Sempringham Priory, Lincolnshire",
+        "latitude": 52.878333,
+        "longitude": -0.3575
+    },
+    {
+        "number": 366,
+        "title": "Cathedral of Saint Paul, London",
+        "house": "(Old) St Paul's Cathedral, London",
+        "latitude": 51.513611,
+        "longitude": -0.098333
+    },
+    {
+        "number": 367,
+        "title": "Abbey of Saint Mary at Lilleshall",
+        "house": "Lillshall Abbey, Shropshire",
+        "latitude": 52.7247,
+        "longitude": -2.3898
+    },
+    {
+        "number": 368,
+        "title": "Priory of Saint Wulfad, Stone",
+        "house": "Stone Priory, Staffordshire",
+        "latitude": 52.901111,
+        "longitude": -2.143889
+    },
+    {
+        "number": 369,
+        "title": "Priory of Saint Guthlac, Hereford",
+        "house": "Saint Guthlac's Priory, Hereford, Herefordshire",
+        "latitude": null,
+        "longitude": null
+    },
+    {
+        "number": 370,
+        "title": "Abbey of Saint Mary, Dale",
+        "house": "Dale (Stanley Park) Abbey, Derbyshire",
+        "latitude": 52.9443,
+        "longitude": -1.3503
+    },
+    {
+        "number": 371,
+        "title": "Abbey of Saint Mary and Saint Modwenna, Burton upon Trent",
+        "house": "Burton (Modwennestow) Abbey, Staffordshire",
+        "latitude": 52.8005,
+        "longitude": -1.6291
+    },
+    {
+        "number": 372,
+        "title": "Saint Mary at Tutbury",
+        "house": "Tutbury Priory, Staffordshire",
+        "latitude": 52.85923590629376,
+        "longitude": -1.6871047857161494
+    },
+    {
+        "number": 373,
+        "title": "Abbey of Saint Mary, Rocester",
+        "house": "Rocester Abbey, Staffordshire",
+        "latitude": 52.95100319475873,
+        "longitude": -1.8356144540462616
+    },
+    {
+        "number": 374,
+        "title": "Priory of Saint Mary and All Saints, Trentham",
+        "house": "Trentham Priory, Staffordshire",
+        "latitude": 52.965278,
+        "longitude": -2.201944
+    },
+    {
+        "number": 375,
+        "title": "Saint Mary",
+        "house": "",
+        "latitude": null,
+        "longitude": null
+    },
+    {
+        "number": 376,
+        "title": "Abbey of Saint Andrew, Owston",
+        "house": "Owston Abbey, Leicestershire",
+        "latitude": 52.663842,
+        "longitude": -0.856526
+    }
+]
